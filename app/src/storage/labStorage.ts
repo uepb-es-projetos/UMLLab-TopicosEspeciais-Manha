@@ -3,7 +3,7 @@ import type { ClassTeamInfo } from '../config/teams';
 import type { ClassShift, UmlLabWorkspace } from '../types/uml';
 
 function getStorageKey(scopeKey: string): string {
-  return `uepb_uml_lab_${scopeKey}_v1`;
+  return `uepb_uml_lab_tees_${scopeKey}_v1`;
 }
 
 export function createId(prefix: string): string {

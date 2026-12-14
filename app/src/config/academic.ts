@@ -4,8 +4,8 @@ export const ACADEMIC_CONFIG = {
   institution: 'Universidade Estadual da Paraíba (UEPB)',
   institutionUpper: 'UNIVERSIDADE ESTADUAL DA PARAÍBA',
   campus: 'Campus VII · Patos-PB',
-  discipline: 'Laboratório de Engenharia de Software I',
-  disciplineUpper: 'LABORATÓRIO DE ENGENHARIA DE SOFTWARE I',
+  discipline: 'Tópicos Especiais de Engenharia de Software I',
+  disciplineUpper: 'TÓPICOS ESPECIAIS DE ENGENHARIA DE SOFTWARE I',
   activityTitle: 'MODELAGEM UML E DEFINIÇÃO DO MVP',
   platformName: 'UML Lab — Laboratório Interativo de Modelagem UML',
   platformShort: 'UML Lab — Modelagem de Software',
@@ -41,6 +41,6 @@ export function getShiftLabel(shift: ClassShift): string {
 export function getRepoForShift(shift: ClassShift): { owner: string; repo: string } {
   return {
     owner: 'uepb-es-projetos',
-    repo: shift === 'MANHA' ? 'UMLLab-LabES1-Manha' : 'UMLLab-LabES1-Noite',
+    repo: shift === 'MANHA' ? 'UMLLab-TopicosEspeciais-Manha' : 'UMLLab-TopicosEspeciais-Noite',
   };
 }

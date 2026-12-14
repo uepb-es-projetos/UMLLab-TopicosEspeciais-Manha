@@ -120,9 +120,9 @@ describe('UML Lab — Validações, Storage e PDF por Equipe', () => {
 
   it('gera link de issue do GitHub e mescla envios de múltiplos integrantes', async () => {
     const ws1 = createEmptyWorkspace('MANHA');
-    ws1.useCaseLab.actors = [{ id: 'a1', name: 'Candidato' }];
-    const { url, bodyText } = await buildSyncIssueUrl('MANHA', 'E1', 'ConectaPro', ws1);
-    expect(url).toContain('github.com/uepb-es-projetos/UMLLab-LabES1-Manha/issues/new');
+    ws1.useCaseLab.actors = [{ id: 'a1', name: 'Cliente' }];
+    const { url, bodyText } = await buildSyncIssueUrl('MANHA', 'E1', 'Agendamento de Barbearia', ws1);
+    expect(url).toContain('github.com/uepb-es-projetos/UMLLab-TopicosEspeciais-Manha/issues/new');
 
     const ws2 = createEmptyWorkspace('MANHA');
     ws2.classLab.classes = [{ id: 'c1', name: 'Vaga', attributes: [], methods: [] }];
